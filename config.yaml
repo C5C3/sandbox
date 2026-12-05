@@ -38,7 +38,7 @@ switches:
   osd-size: 10Gi
 upstream:
   # Read by config_load in scripts/lib/common.sh: the commit of C5C3/cobaltcore that make vendor checks out. scripts/pin.sh moves it.
-  cobaltcore: c19daa38e1473239bdce793e4b508a863b367fc7
+  cobaltcore: 919d714fc454b3979f81d9cf0ed50647d10389a0
 flux:
   # Read by ensure_flux in scripts/lib/hub.sh: the version of the chart flux-operator.
   operator: 0.63.1
